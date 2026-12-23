@@ -1,38 +1,46 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Support - 卡證寶 CardVault</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>客戶支援 Support - 卡證寶 CardVault</title>
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <header>
-    <div class="nav">
-      <a class="brand" href="index.html">卡證寶 CardVault</a>
-      <nav class="links">
-        <a href="index.html">Overview</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms</a>
-        <a href="support.html">Support</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>卡證寶 CardVault</span>
+      </a>
+      <nav class="site-nav">
+        <a href="./index.html">功能總覽</a>
+        <a href="./privacy.html">隱私權政策</a>
+        <a href="./terms.html">服務條款</a>
+        <a href="./support.html">客戶支援</a>
       </nav>
     </div>
   </header>
-  <main>
-    <h1>客戶支援與常見問題 / Support &amp; FAQ</h1>
-    <p>Support Email: <a href="mailto:della.kimko@gmail.com">della.kimko@gmail.com</a> (Response within 24-48 hours)</p>
 
-    <h2>Q1. 忘記主密碼 (Master PIN) 可以遠端重設嗎？</h2>
-    <p>由於卡證寶採用 100% 零知識本機加密且無任何雲端伺服器，開發者無法存取或重設您的密碼。請妥善保管您的主密碼；若已啟用 Face ID / Touch ID，可透過生物辨識解鎖。</p>
+  <main class="container-narrow prose">
+    <h1>客戶支援與常見問題 (Support)</h1>
+    <p class="meta">聯絡信箱：<a href="mailto:della.kimko@gmail.com">della.kimko@gmail.com</a>（通常於 24-48 小時內回覆）</p>
 
-    <h2>Q2. 如何在桌面或鎖定畫面加入發票載具 / 稅號條碼？</h2>
-    <p>在卡證寶將條碼項目開啟「釘選至結帳列」，接著長按 iPhone 桌面或鎖定畫面 -> 點選左上角「編輯 / 加入小工具」 -> 搜尋「CardVault」即可加入。</p>
+    <h2>如何在桌面或鎖定畫面設定多組載具與稅號條碼？</h2>
+    <p>長按 iPhone 桌面或鎖定畫面進入編輯模式，加入「CardVault」小工具後，再次長按該小工具點選「編輯小工具」，即可自訂標題、條碼內容、統編附註與格式（Code 128 或 QR Code）。您可在桌面同時放置多組不同條碼。</p>
 
-    <h2>Q3. 如何恢復 Pro 永久買斷購買紀錄？</h2>
-    <p>打開 App 升級頁面，點選底部「Restore Purchases」，系統將透過 Apple StoreKit 2 自動驗證您的購買與家人共享資格。</p>
+    <h2>忘記主密碼 (Master PIN) 可以遠端重設嗎？</h2>
+    <p>由於卡證寶不設雲端伺服器且採零知識本機加密，開發者無法遠端讀取或重設您的密碼。若先前已啟用 Face ID / Touch ID，仍可透過生物辨識進入卡夾。</p>
+
+    <h2>更換新手機或重新安裝後如何回復 Pro 購買？</h2>
+    <p>請於「設定」分頁點選升級項目，再按左上角「回復購買 (Restore)」，系統將透過 Apple StoreKit 2 自動驗證您的買斷資格或家人共享權限。</p>
   </main>
-  <footer>
-    &copy; 2026 CardVault Support.
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 CardVault.</span>
+      <span><a href="./index.html">Overview</a> · <a href="./privacy.html">Privacy</a> · <a href="./terms.html">Terms</a></span>
+    </div>
   </footer>
 </body>
 </html>
