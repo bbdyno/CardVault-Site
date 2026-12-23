@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - 卡證寶 CardVault</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="index.html">卡證寶 CardVault</a>
+      <nav class="links">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <h1>隱私權政策 / Privacy Policy (100% Offline · Data Not Collected)</h1>
+    <p>Effective Date: December 23, 2026</p>
+
+    <h2>1. 零資料收集承諾 (Zero Data Collection)</h2>
+    <p>卡證寶 (CardVault) 為 100% 純本機離線運作之應用程式。我們不營運任何後端伺服器，亦不收集、不傳輸、不儲存、不出售您的任何個人資料、銀行卡號、身份證件或影像（App Store Privacy Nutrition Label: Data Not Collected）。</p>
+    <p>CardVault operates 100% offline on your device. We do not collect, transmit, store on external servers, or share any personal data, card numbers, ID documents, or analytics.</p>
+
+    <h2>2. 生物辨識零持有聲明 (Zero Biometric Custody - TW PDPA / HK PDPO / CN PIPL)</h2>
+    <p>本應用程式僅透過 Apple 官方 <code>LocalAuthentication</code> 框架呼叫系統 Face ID 或 Touch ID。您的臉部與指紋生物特徵完全由 Apple Secure Enclave 硬體隔離處理，本應用程式從未讀取、存取或儲存任何生物特徵原始數據，並始終提供主密碼 (PIN) 作為替代解鎖方式。</p>
+    <p>Biometric authentication is delegated exclusively to Apple's system <code>LocalAuthentication</code> and Secure Enclave. CardVault never accesses, collects, or stores raw biometric templates, and always provides a local PIN fallback.</p>
+
+    <h2>3. 相機與照片權限 (Camera &amp; Photos Usage)</h2>
+    <p>相機與相簿權限僅用於在本機執行 Apple Vision 離線文字/條碼辨識 (OCR) 及加密匯入證件影像。所有影像處理均在您的裝置記憶體內完成，絕不外傳。</p>
+
+    <h2>4. 本機剪貼簿與加密儲存 (Local Encryption &amp; Ephemeral Clipboard)</h2>
+    <ul>
+      <li>所有憑證均以 CryptoKit <code>AES-256-GCM</code> 加密存放於本機沙盒，金鑰綁定本機 Keychain (<code>WhenUnlockedThisDeviceOnly</code>)。</li>
+      <li>複製敏感號碼時預設啟用 <code>localOnly</code>（阻斷跨裝置通用剪貼簿外洩）並設定 30 秒系統自動銷毀。</li>
+    </ul>
+
+    <h2>5. 聯絡我們 (Contact)</h2>
+    <p>如有任何隱私疑問，請聯絡：<a href="mailto:della.kimko@gmail.com">della.kimko@gmail.com</a></p>
+  </main>
+  <footer>
+    &copy; 2026 CardVault. Zero Network · Zero Tracking.
+  </footer>
+</body>
+</html>
