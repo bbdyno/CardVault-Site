@@ -180,6 +180,50 @@ a:hover { color: var(--forest); }
   max-width: 41em;
 }
 
+.hero-cta-row {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-appstore {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: var(--ink);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 650;
+  font-size: 14.5px;
+  padding: 11px 20px;
+  border-radius: 99px;
+  box-shadow: 0 4px 14px rgba(22, 23, 22, 0.14);
+}
+.btn-appstore:hover {
+  color: #FFFFFF;
+  background: var(--forest);
+}
+.btn-appstore svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+.status-review-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  padding: 8px 15px;
+  border-radius: 99px;
+}
+
 /* Interactive Watermark Studio Grid */
 .studio-grid {
   display: grid;

@@ -52,6 +52,13 @@
       </div>
       <h1 data-i18n="heroTitle">傳證件影本前先蓋防盜章，常用卡號與載具安靜留在手機裡。</h1>
       <p class="hero-lede" data-i18n="heroLede">不連雲端、不建帳號、不含任何追蹤 SDK。下方提供與 App 相同排版的純瀏覽器防盜浮水印工具：一切運算均在此分頁記憶體內完成，即使關閉 Wi-Fi 亦能立即壓印並以 A4 1:1 實體尺寸列印。</p>
+      <div class="hero-cta-row">
+        <a id="appstore-cta" class="btn-appstore" href="https://apps.apple.com/tw/app/id6851582166" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.78-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
+          <span data-i18n="appStoreBtn">App Store 下載 (iPhone &amp; iPad)</span>
+        </a>
+        <span id="review-status-pill" class="status-review-pill" data-i18n="reviewPendingPill">App Store 審核上架中 · 網頁版浮水印工具可直接使用</span>
+      </div>
     </section>
 
     <!-- Live Working 100% Client-Side ID Watermark & A4 1:1 Studio -->
@@ -235,6 +242,9 @@
   (function () {
     'use strict';
 
+    var APP_STORE_LIVE = false;
+    var APP_STORE_ID = '6851582166';
+
     var I18N = {
       'zh-Hant': {
         htmlLang: 'zh-Hant',
@@ -306,7 +316,10 @@
         spec3Key: '緊急偽裝密碼 (Duress PIN)',
         spec3Sub: '輸入第二組密碼時僅開啟無害會員卡夾',
         spec3Val: '雙金鑰獨立空間',
-        footerCopy: '© 2026 CardVault. 所有卡證與影像 100% 僅留存於您的裝置本機。'
+        footerCopy: '© 2026 CardVault. 所有卡證與影像 100% 僅留存於您的裝置本機。',
+        storeCountry: 'tw',
+        appStoreBtn: 'App Store 免費下載 (iPhone & iPad)',
+        reviewPendingPill: 'iOS 版 App Store 審核上架中 · 下方網頁版浮水印工具可立即免費使用'
       },
       'zh-HK': {
         htmlLang: 'zh-HK',
@@ -378,7 +391,10 @@
         spec3Key: '緊急偽裝密碼 (Duress PIN)',
         spec3Sub: '輸入第二組密碼時只開啟普通會員卡介面',
         spec3Val: '雙金鑰獨立空間',
-        footerCopy: '© 2026 CardVault. 所有卡證及相片 100% 僅儲存於閣下裝置本機。'
+        footerCopy: '© 2026 CardVault. 所有卡證及相片 100% 僅儲存於閣下裝置本機。',
+        storeCountry: 'hk',
+        appStoreBtn: 'App Store 免費下載 (iPhone & iPad)',
+        reviewPendingPill: 'iOS 版 App Store 審核上架中 · 下方網頁版水印工具可即刻免費使用'
       },
       'zh-Hans': {
         htmlLang: 'zh-Hans',
@@ -450,7 +466,10 @@
         spec3Key: '紧急伪装密码 (Duress PIN)',
         spec3Sub: '输入第二组密码仅打开普通超市会员卡夹',
         spec3Val: '双密钥独立空间',
-        footerCopy: '© 2026 CardVault. 所有卡证与影像 100% 仅保存在您的设备本地。'
+        footerCopy: '© 2026 CardVault. 所有卡证与影像 100% 仅保存在您的设备本地。',
+        storeCountry: 'cn',
+        appStoreBtn: 'App Store 免费下载 (iPhone & iPad)',
+        reviewPendingPill: 'iOS 版 App Store 审核上架中 · 下方网页版防伪水印工具可立即免费使用'
       },
       'ko': {
         htmlLang: 'ko',
@@ -522,7 +541,10 @@
         spec3Key: '위급용 미끼 보관함 (Duress PIN)',
         spec3Sub: '보조 비밀번호 입력 시 일반 멤버십 화면만 노출',
         spec3Val: '이중 키 분리 금고',
-        footerCopy: '© 2026 CardVault. 모든 카드와 신분증 데이터는 100% 사용자 기기 내부에만 저장됩니다.'
+        footerCopy: '© 2026 CardVault. 모든 카드와 신분증 데이터는 100% 사용자 기기 내부에만 저장됩니다.',
+        storeCountry: 'kr',
+        appStoreBtn: 'App Store에서 무료 다운로드',
+        reviewPendingPill: 'iOS 앱 App Store 출시 심사 중 · 아래 웹 워터마크 도구는 지금 바로 무료로 쓸 수 있습니다'
       },
       'en': {
         htmlLang: 'en',
@@ -594,7 +616,10 @@
         spec3Key: 'Duress Decoy Vault',
         spec3Sub: 'Entering a secondary PIN opens a harmless loyalty card list',
         spec3Val: 'Dual-key isolation',
-        footerCopy: '© 2026 CardVault. 100% of your credentials and scans stay on your device.'
+        footerCopy: '© 2026 CardVault. 100% of your credentials and scans stay on your device.',
+        storeCountry: 'us',
+        appStoreBtn: 'Download on the App Store',
+        reviewPendingPill: 'iOS v1.0 currently in App Store Review · Use the live local watermark tool below for free'
       }
     };
 
@@ -854,6 +879,14 @@
       document.getElementById('shot-img-1').src = './assets/shots/' + f + '-01.png';
       document.getElementById('shot-img-2').src = './assets/shots/' + f + '-02.png';
       document.getElementById('shot-img-3').src = './assets/shots/' + f + '-03.png';
+
+      var ctaEl = document.getElementById('appstore-cta');
+      var pillEl = document.getElementById('review-status-pill');
+      if (ctaEl && pillEl) {
+        ctaEl.href = 'https://apps.apple.com/' + (dict.storeCountry || 'tw') + '/app/id' + APP_STORE_ID;
+        ctaEl.hidden = !APP_STORE_LIVE;
+        pillEl.hidden = APP_STORE_LIVE;
+      }
 
       rebuildPresetChips(prevPresets);
       renderSpecimenCanvas();
